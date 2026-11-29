@@ -5,3 +5,4 @@
 | 20261129-062951-2d-overview.png | https://github.com/ArcBlock/arc | 2026-11-29T06:29:51Z | robmao@robmaos-Mac-Studio |
 | 20261129-062958-pbr-3d-overview.png | https://github.com/ArcBlock/arc | 2026-11-29T06:29:58Z | robmao@robmaos-Mac-Studio |
 | 20261129-063004-pbr-3d-walk-beach.png | https://github.com/ArcBlock/arc | 2026-11-29T06:30:04Z | robmao@robmaos-Mac-Studio |
+| 20261129-063010-pbr-3d-walk-pier-end.png | https://github.com/ArcBlock/arc | 2026-11-29T06:30:10Z | robmao@robmaos-Mac-Studio |
