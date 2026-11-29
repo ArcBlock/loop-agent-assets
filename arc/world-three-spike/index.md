@@ -16,3 +16,4 @@
 | 20261129-035324-golden-summer-3d-walk.png | https://github.com/ArcBlock/arc | 2026-11-29T03:53:24Z | robmao@robmaos-Mac-Studio |
 | 20261129-041545-ab-dusk-pbr-3d-overview.png | https://github.com/ArcBlock/arc | 2026-11-29T04:15:45Z | robmao@robmaos-Mac-Studio |
 | 20261129-041551-ab-golden-pbr-3d-overview.png | https://github.com/ArcBlock/arc | 2026-11-29T04:15:51Z | robmao@robmaos-Mac-Studio |
+| 20261129-041555-ab-golden-pbr-3d-walk.png | https://github.com/ArcBlock/arc | 2026-11-29T04:15:55Z | robmao@robmaos-Mac-Studio |
