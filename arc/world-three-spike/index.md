@@ -19,3 +19,4 @@
 | 20261129-041555-ab-golden-pbr-3d-walk.png | https://github.com/ArcBlock/arc | 2026-11-29T04:15:55Z | robmao@robmaos-Mac-Studio |
 | 20261129-041558-c-dusk-pbr-3d-overview.png | https://github.com/ArcBlock/arc | 2026-11-29T04:15:58Z | robmao@robmaos-Mac-Studio |
 | 20261129-041602-c-golden-pbr-3d-overview.png | https://github.com/ArcBlock/arc | 2026-11-29T04:16:02Z | robmao@robmaos-Mac-Studio |
+| 20261129-041606-c-golden-pbr-3d-walk.png | https://github.com/ArcBlock/arc | 2026-11-29T04:16:06Z | robmao@robmaos-Mac-Studio |
