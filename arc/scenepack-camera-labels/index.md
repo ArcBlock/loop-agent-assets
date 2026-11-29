@@ -3,3 +3,4 @@
 | file | source | uploaded | by |
 |---|---|---|---|
 | 20261129-005043-01-solstice-before.png | https://github.com/ArcBlock/arc | 2026-11-29T00:50:43Z | robmao@robmaos-Mac-Studio |
+| 20261129-005048-02-solstice-after.png | https://github.com/ArcBlock/arc | 2026-11-29T00:50:48Z | robmao@robmaos-Mac-Studio |
