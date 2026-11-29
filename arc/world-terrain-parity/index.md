@@ -3,3 +3,4 @@
 | file | source | uploaded | by |
 |---|---|---|---|
 | 20261129-013516-after-solstice-hd-2d.png | https://github.com/ArcBlock/arc | 2026-11-29T01:35:16Z | robmao@robmaos-Mac-Studio |
+| 20261129-013523-after-solstice-stylized-3d.png | https://github.com/ArcBlock/arc | 2026-11-29T01:35:23Z | robmao@robmaos-Mac-Studio |
