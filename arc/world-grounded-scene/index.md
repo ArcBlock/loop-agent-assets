@@ -8,3 +8,4 @@
 | 20261129-031125-04-summer-3d-labels-after.png | https://github.com/ArcBlock/arc | 2026-11-29T03:11:25Z | robmao@robmaos-Mac-Studio |
 | 20261129-031131-solstice-summer3d-after-follow.png | https://github.com/ArcBlock/arc | 2026-11-29T03:11:31Z | robmao@robmaos-Mac-Studio |
 | 20261129-031136-solstice-summer3d-after-overview.png | https://github.com/ArcBlock/arc | 2026-11-29T03:11:36Z | robmao@robmaos-Mac-Studio |
+| 20261129-031140-solstice-summer3d-after-stylized-overview.png | https://github.com/ArcBlock/arc | 2026-11-29T03:11:40Z | robmao@robmaos-Mac-Studio |
