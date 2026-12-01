@@ -13,3 +13,4 @@
 | 20261201-024040-09-account.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:40Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024047-10-status.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:47Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024054-11-status-member-down.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:54Z | wangshijun@wangshijun-mac-studio |
+| 20261201-024106-12-confirm-guard-freeze.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:41:06Z | wangshijun@wangshijun-mac-studio |
