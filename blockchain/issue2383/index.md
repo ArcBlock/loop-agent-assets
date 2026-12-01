@@ -5,3 +5,4 @@
 | 20261201-023941-01-passkey-prf-refused.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:39:41Z | wangshijun@wangshijun-mac-studio |
 | 20261201-023951-02-welcome.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:39:51Z | wangshijun@wangshijun-mac-studio |
 | 20261201-023957-03-passkey.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:39:58Z | wangshijun@wangshijun-mac-studio |
+| 20261201-024005-04-password-short.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:05Z | wangshijun@wangshijun-mac-studio |
