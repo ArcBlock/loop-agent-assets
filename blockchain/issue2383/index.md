@@ -7,3 +7,4 @@
 | 20261201-023957-03-passkey.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:39:58Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024005-04-password-short.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:05Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024013-05-invite.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:13Z | wangshijun@wangshijun-mac-studio |
+| 20261201-024020-06-enroll.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:20Z | wangshijun@wangshijun-mac-studio |
