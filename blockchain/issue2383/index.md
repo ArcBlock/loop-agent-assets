@@ -17,3 +17,4 @@
 | 20261201-024114-13-guard-frozen.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:41:14Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024121-14-backup.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:41:21Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024128-15-restore-unlock.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:41:28Z | wangshijun@wangshijun-mac-studio |
+| 20261201-024138-16-restored.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:41:38Z | wangshijun@wangshijun-mac-studio |
