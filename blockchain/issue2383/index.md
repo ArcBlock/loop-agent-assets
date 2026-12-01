@@ -20,3 +20,4 @@
 | 20261201-024138-16-restored.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:41:38Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024149-16a-guard-despite.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:41:49Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024156-17-vault-frozen.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:41:56Z | wangshijun@wangshijun-mac-studio |
+| 20261201-024206-17a-freeze-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:42:06Z | wangshijun@wangshijun-mac-studio |
