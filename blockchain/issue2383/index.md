@@ -11,3 +11,4 @@
 | 20261201-024026-07-plates.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:26Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024033-08-plates-check.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:33Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024040-09-account.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:40Z | wangshijun@wangshijun-mac-studio |
+| 20261201-024047-10-status.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:47Z | wangshijun@wangshijun-mac-studio |
