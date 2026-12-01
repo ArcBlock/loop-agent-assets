@@ -9,3 +9,4 @@
 | 20261201-024013-05-invite.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:13Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024020-06-enroll.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:20Z | wangshijun@wangshijun-mac-studio |
 | 20261201-024026-07-plates.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:26Z | wangshijun@wangshijun-mac-studio |
+| 20261201-024033-08-plates-check.png | https://github.com/ArcBlock/blockchain | 2026-12-01T02:40:33Z | wangshijun@wangshijun-mac-studio |
