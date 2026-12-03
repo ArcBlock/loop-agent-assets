@@ -6,3 +6,4 @@
 | 20261203-073550-desktop-07-case4-connect-lists-mpc-wallet.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:35:50Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073607-desktop-09-case4-deposit-review.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:36:07Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073619-desktop-10-case4-deposited.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:36:19Z | wangshijun@wangshijun-mac-studio |
+| 20261203-073633-phone-06-case4-offered-before-mpc-is-on.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:36:33Z | wangshijun@wangshijun-mac-studio |
