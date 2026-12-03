@@ -9,3 +9,4 @@
 | 20261203-035817-v3-zh-pricing-desktop-dark-full.png | https://github.com/ArcBlock/arcblock-site | 2026-12-03T03:58:17Z | robmao@robmaos-Mac-Studio |
 | 20261203-035823-v3-zh-pricing-desktop-light-full.png | https://github.com/ArcBlock/arcblock-site | 2026-12-03T03:58:23Z | robmao@robmaos-Mac-Studio |
 | 20261203-035829-v3-zh-pricing-phone-dark-full.png | https://github.com/ArcBlock/arcblock-site | 2026-12-03T03:58:29Z | robmao@robmaos-Mac-Studio |
+| 20261203-035835-v3-zh-pricing-phone-light-full.png | https://github.com/ArcBlock/arcblock-site | 2026-12-03T03:58:35Z | robmao@robmaos-Mac-Studio |
