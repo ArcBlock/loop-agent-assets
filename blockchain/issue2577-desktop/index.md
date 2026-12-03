@@ -9,3 +9,4 @@
 | 20261203-045635-03-header-760.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:56:35Z | wangshijun@wangshijun-mac-studio |
 | 20261203-045648-03-plates-3-of-3.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:56:49Z | wangshijun@wangshijun-mac-studio |
 | 20261203-045707-04-wallet-created.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:57:07Z | wangshijun@wangshijun-mac-studio |
+| 20261203-045721-05-drill-done.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:57:21Z | wangshijun@wangshijun-mac-studio |
