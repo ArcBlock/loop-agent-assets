@@ -13,3 +13,4 @@
 | 20261203-093232-pending-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T09:32:32Z | wangshijun@wangshijun-mac-studio |
 | 20261203-093243-pending-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T09:32:43Z | wangshijun@wangshijun-mac-studio |
 | 20261203-093254-pending-open-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T09:32:54Z | wangshijun@wangshijun-mac-studio |
+| 20261203-093305-plain-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T09:33:05Z | wangshijun@wangshijun-mac-studio |
