@@ -40,3 +40,4 @@
 | 20261203-073647-onboarding-4b-plate-check-zh-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:36:47Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073658-onboarding-4b-plate-check-zh-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:36:58Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073710-signer-chain-rejected-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:37:10Z | wangshijun@wangshijun-mac-studio |
+| 20261203-073721-signer-chain-rejected-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:37:21Z | wangshijun@wangshijun-mac-studio |
