@@ -7,3 +7,4 @@
 | 20261203-075637-home-locked-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:56:37Z | wangshijun@wangshijun-mac-studio |
 | 20261203-075651-home-locked-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:56:51Z | wangshijun@wangshijun-mac-studio |
 | 20261203-075703-home-plain-metamask-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:57:03Z | wangshijun@wangshijun-mac-studio |
+| 20261203-075714-home-plain-metamask-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:57:14Z | wangshijun@wangshijun-mac-studio |
