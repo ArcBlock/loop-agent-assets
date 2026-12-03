@@ -33,3 +33,4 @@
 | 20261203-073517-onboarding-3-enroll-zh-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:35:17Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073528-onboarding-3-enroll-zh-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:35:28Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073546-onboarding-4-plate1-en-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:35:46Z | wangshijun@wangshijun-mac-studio |
+| 20261203-073556-onboarding-4-plate1-zh-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:35:56Z | wangshijun@wangshijun-mac-studio |
