@@ -29,3 +29,4 @@
 | 20261203-051906-25-topup-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:19:06Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051919-26-home-private-balance-topped-up.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:19:19Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051940-27-pay-form.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:19:40Z | wangshijun@wangshijun-mac-studio |
+| 20261203-052002-28-pay-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:20:02Z | wangshijun@wangshijun-mac-studio |
