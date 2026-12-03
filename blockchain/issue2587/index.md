@@ -48,3 +48,4 @@
 | 20261203-073819-signer-freeze-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:38:19Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073834-signer-freeze-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:38:34Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073844-signer-member-refused-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:38:44Z | wangshijun@wangshijun-mac-studio |
+| 20261203-073855-signer-member-refused-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:38:55Z | wangshijun@wangshijun-mac-studio |
