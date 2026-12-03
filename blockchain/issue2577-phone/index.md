@@ -49,3 +49,4 @@
 | 20261203-052452-45-drill-done.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:24:52Z | wangshijun@wangshijun-mac-studio |
 | 20261203-052504-46-recover-empty-start.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:25:04Z | wangshijun@wangshijun-mac-studio |
 | 20261203-052515-47-recover-empty-ready.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:25:15Z | wangshijun@wangshijun-mac-studio |
+| 20261203-052528-48-recover-empty-done.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:25:28Z | wangshijun@wangshijun-mac-studio |
