@@ -7,3 +7,4 @@
 | 20261203-073021-gallery-create-mpc-binding-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:30:21Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073032-gallery-create-mpc-binding-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:30:32Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073042-gallery-create-mpc-ready-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:30:42Z | wangshijun@wangshijun-mac-studio |
+| 20261203-073052-gallery-create-mpc-ready-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:30:52Z | wangshijun@wangshijun-mac-studio |
