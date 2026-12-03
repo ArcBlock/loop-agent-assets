@@ -5,3 +5,4 @@
 | 20261203-072953-drill-first-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:29:53Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073009-drill-first-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:30:09Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073021-gallery-create-mpc-binding-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:30:21Z | wangshijun@wangshijun-mac-studio |
+| 20261203-073032-gallery-create-mpc-binding-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:30:32Z | wangshijun@wangshijun-mac-studio |
