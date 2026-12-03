@@ -27,3 +27,4 @@
 | 20261203-051837-23-mpc-deposit-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:18:37Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051853-24-home-two-water-levels.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:18:53Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051906-25-topup-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:19:06Z | wangshijun@wangshijun-mac-studio |
+| 20261203-051919-26-home-private-balance-topped-up.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:19:19Z | wangshijun@wangshijun-mac-studio |
