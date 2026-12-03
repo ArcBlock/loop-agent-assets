@@ -50,3 +50,4 @@
 | 20261203-051055-44-recover-empty-start.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:10:55Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051107-45-recover-empty-ready.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:11:07Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051118-46-recover-empty-done.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:11:18Z | wangshijun@wangshijun-mac-studio |
+| 20261203-051130-47-recover-empty-same-mpc-address.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:11:30Z | wangshijun@wangshijun-mac-studio |
