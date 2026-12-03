@@ -32,3 +32,4 @@
 | 20261203-052002-28-pay-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:20:02Z | wangshijun@wangshijun-mac-studio |
 | 20261203-052017-29-pay-signer-progress.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:20:17Z | wangshijun@wangshijun-mac-studio |
 | 20261203-052041-30-pay-signature-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:20:41Z | wangshijun@wangshijun-mac-studio |
+| 20261203-052055-31-pay-done.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:20:55Z | wangshijun@wangshijun-mac-studio |
