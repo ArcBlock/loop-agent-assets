@@ -3,3 +3,4 @@
 | file | source | uploaded | by |
 |---|---|---|---|
 | 20261203-082723-account-advanced-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:27:23Z | wangshijun@wangshijun-mac-studio |
+| 20261203-082740-account-advanced-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:27:40Z | wangshijun@wangshijun-mac-studio |
