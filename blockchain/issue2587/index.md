@@ -19,3 +19,4 @@
 | 20261203-073240-onboarding-1-fingerprint-en-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:32:40Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073253-onboarding-1-fingerprint-en-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:32:53Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073303-onboarding-1-fingerprint-zh-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:33:03Z | wangshijun@wangshijun-mac-studio |
+| 20261203-073315-onboarding-1-fingerprint-zh-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:33:15Z | wangshijun@wangshijun-mac-studio |
