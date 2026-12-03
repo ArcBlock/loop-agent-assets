@@ -14,3 +14,4 @@
 | 20261203-073140-gallery-withdraw-received-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:31:40Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073151-onboarding-0-start-en-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:31:51Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073203-onboarding-0-start-en-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:32:03Z | wangshijun@wangshijun-mac-studio |
+| 20261203-073217-onboarding-0-start-zh-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:32:17Z | wangshijun@wangshijun-mac-studio |
