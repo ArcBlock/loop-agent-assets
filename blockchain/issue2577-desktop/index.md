@@ -52,3 +52,4 @@
 | 20261203-051118-46-recover-empty-done.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:11:18Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051130-47-recover-empty-same-mpc-address.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:11:30Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051142-48-emergency-freeze.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:11:42Z | wangshijun@wangshijun-mac-studio |
+| 20261203-052625-35-stop-shield-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:26:25Z | wangshijun@wangshijun-mac-studio |
