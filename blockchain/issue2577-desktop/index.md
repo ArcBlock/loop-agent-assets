@@ -35,3 +35,4 @@
 | 20261203-050513-28-pay-signature-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:05:13Z | wangshijun@wangshijun-mac-studio |
 | 20261203-050529-29-pay-done.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:05:29Z | wangshijun@wangshijun-mac-studio |
 | 20261203-050606-30-withdraw-form.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:06:06Z | wangshijun@wangshijun-mac-studio |
+| 20261203-050622-31-withdraw-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:06:22Z | wangshijun@wangshijun-mac-studio |
