@@ -38,3 +38,4 @@
 | 20261203-050622-31-withdraw-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:06:22Z | wangshijun@wangshijun-mac-studio |
 | 20261203-050643-32-withdraw-claimed.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:06:43Z | wangshijun@wangshijun-mac-studio |
 | 20261203-050710-33-security-center.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:07:10Z | wangshijun@wangshijun-mac-studio |
+| 20261203-050727-34-shield-alert-gate.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:07:27Z | wangshijun@wangshijun-mac-studio |
