@@ -8,3 +8,4 @@
 | 20261203-081055-account-frozen-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:10:55Z | wangshijun@wangshijun-mac-studio |
 | 20261203-081117-account-locked-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:11:17Z | wangshijun@wangshijun-mac-studio |
 | 20261203-081136-account-locked-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:11:36Z | wangshijun@wangshijun-mac-studio |
+| 20261203-081158-account-pending-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:11:58Z | wangshijun@wangshijun-mac-studio |
