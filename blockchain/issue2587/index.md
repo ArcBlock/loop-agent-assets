@@ -53,3 +53,4 @@
 | 20261203-073918-signer-member-share-invalid-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:39:18Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073929-signer-relay-unavailable-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:39:29Z | wangshijun@wangshijun-mac-studio |
 | 20261203-073940-signer-relay-unavailable-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:39:40Z | wangshijun@wangshijun-mac-studio |
+| 20261203-073950-signer-success-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:39:50Z | wangshijun@wangshijun-mac-studio |
