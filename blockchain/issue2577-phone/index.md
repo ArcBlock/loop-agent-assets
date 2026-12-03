@@ -23,3 +23,4 @@
 | 20261203-051717-19-wallet-created.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:17:17Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051731-20-drill-done.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:17:31Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051756-21-mpc-bind-confirm.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:17:56Z | wangshijun@wangshijun-mac-studio |
+| 20261203-051814-22-mpc-created-bound-as-locker.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:18:14Z | wangshijun@wangshijun-mac-studio |
