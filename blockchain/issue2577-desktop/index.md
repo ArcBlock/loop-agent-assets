@@ -19,3 +19,4 @@
 | 20261203-045954-12-case2-unprotect-sheet.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:59:54Z | wangshijun@wangshijun-mac-studio |
 | 20261203-050022-13-case2-unprotect-pending.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:00:22Z | wangshijun@wangshijun-mac-studio |
 | 20261203-050045-14-plates-1-of-3.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:00:45Z | wangshijun@wangshijun-mac-studio |
+| 20261203-050104-15-plates-2-of-3.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:01:04Z | wangshijun@wangshijun-mac-studio |
