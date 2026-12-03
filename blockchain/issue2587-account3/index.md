@@ -9,3 +9,4 @@
 | 20261203-093147-locked-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T09:31:47Z | wangshijun@wangshijun-mac-studio |
 | 20261203-093158-locked-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T09:31:58Z | wangshijun@wangshijun-mac-studio |
 | 20261203-093209-onboarding-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T09:32:09Z | wangshijun@wangshijun-mac-studio |
+| 20261203-093221-onboarding-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T09:32:21Z | wangshijun@wangshijun-mac-studio |
