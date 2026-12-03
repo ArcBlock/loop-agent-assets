@@ -10,3 +10,4 @@
 | 20261203-075714-home-plain-metamask-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:57:14Z | wangshijun@wangshijun-mac-studio |
 | 20261203-075727-home-two-addresses-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:57:27Z | wangshijun@wangshijun-mac-studio |
 | 20261203-075739-home-two-addresses-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:57:39Z | wangshijun@wangshijun-mac-studio |
+| 20261203-075752-home-unlocked-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T07:57:52Z | wangshijun@wangshijun-mac-studio |
