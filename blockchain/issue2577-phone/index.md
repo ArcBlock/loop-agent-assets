@@ -6,3 +6,4 @@
 | 20261203-051208-02-case1-vault-page-no-wallet-needed.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:12:08Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051218-03-plates-1-of-3.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:12:18Z | wangshijun@wangshijun-mac-studio |
 | 20261203-051231-04-plates-2-of-3.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:12:31Z | wangshijun@wangshijun-mac-studio |
+| 20261203-051243-05-plates-3-of-3.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:12:43Z | wangshijun@wangshijun-mac-studio |
