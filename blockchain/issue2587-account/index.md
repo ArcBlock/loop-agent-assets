@@ -12,3 +12,4 @@
 | 20261203-081214-account-pending-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:12:14Z | wangshijun@wangshijun-mac-studio |
 | 20261203-081227-account-plain-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:12:27Z | wangshijun@wangshijun-mac-studio |
 | 20261203-081240-account-plain-390.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:12:40Z | wangshijun@wangshijun-mac-studio |
+| 20261203-081259-account-two-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-03T08:12:59Z | wangshijun@wangshijun-mac-studio |
