@@ -3,3 +3,4 @@
 | file | source | uploaded | by |
 |---|---|---|---|
 | 20261203-045533-01-case1-metamask-connected.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:55:33Z | wangshijun@wangshijun-mac-studio |
+| 20261203-045549-01-plates-1-of-3.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:55:49Z | wangshijun@wangshijun-mac-studio |
