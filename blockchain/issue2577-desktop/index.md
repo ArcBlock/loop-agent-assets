@@ -14,3 +14,4 @@
 | 20261203-045758-07-case2-protect-sheet.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:57:58Z | wangshijun@wangshijun-mac-studio |
 | 20261203-045828-08-case2-protected-locker.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:58:28Z | wangshijun@wangshijun-mac-studio |
 | 20261203-045848-09-case2-deposited.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:58:48Z | wangshijun@wangshijun-mac-studio |
+| 20261203-045909-10-case2-withdraw-form.png | https://github.com/ArcBlock/blockchain | 2026-12-03T04:59:09Z | wangshijun@wangshijun-mac-studio |
