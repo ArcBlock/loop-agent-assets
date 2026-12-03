@@ -41,3 +41,4 @@
 | 20261203-050727-34-shield-alert-gate.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:07:27Z | wangshijun@wangshijun-mac-studio |
 | 20261203-050802-36-shield-stopped.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:08:02Z | wangshijun@wangshijun-mac-studio |
 | 20261203-050819-37-floor-lowering-alert.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:08:19Z | wangshijun@wangshijun-mac-studio |
+| 20261203-050837-38-floor-lowering-cancelled.png | https://github.com/ArcBlock/blockchain | 2026-12-03T05:08:37Z | wangshijun@wangshijun-mac-studio |
