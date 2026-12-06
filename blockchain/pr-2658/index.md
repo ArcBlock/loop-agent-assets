@@ -6,3 +6,4 @@
 | 20261206-234252-create-mpc-binding.zh.390.png | https://github.com/ArcBlock/blockchain | 2026-12-06T23:42:52Z | wangshijun@wangshijun-mac-studio |
 | 20261206-234259-create-mpc-binding.zh.720.png | https://github.com/ArcBlock/blockchain | 2026-12-06T23:42:59Z | wangshijun@wangshijun-mac-studio |
 | 20261206-234307-create-mpc-binding.zh.960.png | https://github.com/ArcBlock/blockchain | 2026-12-06T23:43:07Z | wangshijun@wangshijun-mac-studio |
+| 20261206-234315-create-mpc-failed.zh.1280.png | https://github.com/ArcBlock/blockchain | 2026-12-06T23:43:15Z | wangshijun@wangshijun-mac-studio |
