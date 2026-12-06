@@ -15,3 +15,4 @@
 | 20261206-234402-protect-cached.zh.720.png | https://github.com/ArcBlock/blockchain | 2026-12-06T23:44:02Z | wangshijun@wangshijun-mac-studio |
 | 20261206-234414-protect-cached.zh.960.png | https://github.com/ArcBlock/blockchain | 2026-12-06T23:44:14Z | wangshijun@wangshijun-mac-studio |
 | 20261206-234423-protect-ok.zh.1280.png | https://github.com/ArcBlock/blockchain | 2026-12-06T23:44:23Z | wangshijun@wangshijun-mac-studio |
+| 20261206-234431-protect-ok.zh.390.png | https://github.com/ArcBlock/blockchain | 2026-12-06T23:44:31Z | wangshijun@wangshijun-mac-studio |
