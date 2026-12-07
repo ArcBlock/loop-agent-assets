@@ -9,3 +9,4 @@
 | 20261207-002421-deposit-zh-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:24:21Z | wangshijun@wangshijun-mac-studio |
 | 20261207-002429-deposit-zh-390.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:24:29Z | wangshijun@wangshijun-mac-studio |
 | 20261207-002437-deposit-zh-720.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:24:37Z | wangshijun@wangshijun-mac-studio |
+| 20261207-002445-deposit-zh-960.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:24:45Z | wangshijun@wangshijun-mac-studio |
