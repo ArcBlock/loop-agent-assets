@@ -3,3 +3,4 @@
 | file | source | uploaded | by |
 |---|---|---|---|
 | 20261207-002348-deposit-expanded-zh-1280.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:23:48Z | wangshijun@wangshijun-mac-studio |
+| 20261207-002357-deposit-expanded-zh-390.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:23:57Z | wangshijun@wangshijun-mac-studio |
