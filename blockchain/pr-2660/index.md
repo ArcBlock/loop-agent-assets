@@ -5,3 +5,4 @@
 | 20261207-005541-account-row-expanded-1280-zh.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:55:41Z | wangshijun@wangshijun-mac-studio |
 | 20261207-005551-account-row-expanded-390-zh.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:55:51Z | wangshijun@wangshijun-mac-studio |
 | 20261207-005559-account-row-expanded-720-zh.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:55:59Z | wangshijun@wangshijun-mac-studio |
+| 20261207-005608-account-row-expanded-960-zh.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:56:08Z | wangshijun@wangshijun-mac-studio |
