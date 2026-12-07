@@ -11,3 +11,4 @@
 | 20261207-005632-bridge-withdraw-preselected-720-zh.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:56:32Z | wangshijun@wangshijun-mac-studio |
 | 20261207-005639-bridge-withdraw-preselected-960-zh.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:56:39Z | wangshijun@wangshijun-mac-studio |
 | 20261207-005647-bridge-withdraw-preselected-other-wallet-1280-zh.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:56:47Z | wangshijun@wangshijun-mac-studio |
+| 20261207-005654-bridge-withdraw-preselected-other-wallet-390-zh.png | https://github.com/ArcBlock/blockchain | 2026-12-07T00:56:54Z | wangshijun@wangshijun-mac-studio |
