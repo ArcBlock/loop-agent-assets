@@ -404,3 +404,4 @@
 | 05-solstice-after-review-fixes.png | https://github.com/ArcBlock/arc | 2026-11-29T01:02:09Z | robmao@robmaos-Mac-Studio |
 | pr-14598-desktop-light-zh.png | https://github.com/ArcBlock/arc | 2026-12-10T12:06:47Z | wangshijun@wangshijun-mac-studio |
 | pr-14598-desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-10T12:06:59Z | wangshijun@wangshijun-mac-studio |
+| pr-14598-mobile-light-en.png | https://github.com/ArcBlock/arc | 2026-12-10T12:07:09Z | wangshijun@wangshijun-mac-studio |
