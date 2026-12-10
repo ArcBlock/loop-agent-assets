@@ -406,3 +406,4 @@
 | pr-14598-desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-10T12:06:59Z | wangshijun@wangshijun-mac-studio |
 | pr-14598-mobile-light-en.png | https://github.com/ArcBlock/arc | 2026-12-10T12:07:09Z | wangshijun@wangshijun-mac-studio |
 | pr-14598-desktop-denied-zh.png | https://github.com/ArcBlock/arc | 2026-12-10T12:07:18Z | wangshijun@wangshijun-mac-studio |
+| pr-14599-well-known-service-user-teams-arcblock-phone-light-full.png | https://github.com/ArcBlock/arc | 2026-12-10T15:48:50Z | wangshijun@wangshijun-mac-studio |
