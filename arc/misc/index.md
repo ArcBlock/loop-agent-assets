@@ -415,3 +415,4 @@
 | pr-14600/desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-10T17:28:18Z | wangshijun@wangshijun-mac-studio |
 | pr-14600/mobile-light-en.png | https://github.com/ArcBlock/arc | 2026-12-10T17:28:27Z | wangshijun@wangshijun-mac-studio |
 | pr-14600/desktop-light-zh.png | https://github.com/ArcBlock/arc | 2026-12-10T17:28:36Z | wangshijun@wangshijun-mac-studio |
+| pr-14600/desktop-issue-dialog-en.png | https://github.com/ArcBlock/arc | 2026-12-10T17:28:45Z | wangshijun@wangshijun-mac-studio |
