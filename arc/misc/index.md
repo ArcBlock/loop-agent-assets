@@ -403,3 +403,4 @@
 | agy-account-cards-12178.png | https://github.com/ArcBlock/arc | 2026-11-23T12:14:57Z | robmao@robmaos-Mac-Studio |
 | 05-solstice-after-review-fixes.png | https://github.com/ArcBlock/arc | 2026-11-29T01:02:09Z | robmao@robmaos-Mac-Studio |
 | pr-14598-desktop-light-zh.png | https://github.com/ArcBlock/arc | 2026-12-10T12:06:47Z | wangshijun@wangshijun-mac-studio |
+| pr-14598-desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-10T12:06:59Z | wangshijun@wangshijun-mac-studio |
