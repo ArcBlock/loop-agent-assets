@@ -412,3 +412,4 @@
 | pr-14599-admin-teams-delete-dialog-zh-desktop-light.png | https://github.com/ArcBlock/arc | 2026-12-10T15:50:22Z | wangshijun@wangshijun-mac-studio |
 | --name | https://github.com/ArcBlock/arc | 2026-12-10T17:26:24Z | wangshijun@wangshijun-mac-studio |
 | pr-14600/desktop-light-en.png | https://github.com/ArcBlock/arc | 2026-12-10T17:28:08Z | wangshijun@wangshijun-mac-studio |
+| pr-14600/desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-10T17:28:18Z | wangshijun@wangshijun-mac-studio |
