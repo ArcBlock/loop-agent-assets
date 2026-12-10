@@ -409,3 +409,4 @@
 | pr-14599-well-known-service-user-teams-arcblock-phone-light-full.png | https://github.com/ArcBlock/arc | 2026-12-10T15:48:50Z | wangshijun@wangshijun-mac-studio |
 | pr-14599-well-known-service-user-teams-arcblock-locale-zh-desktop-light-full.png | https://github.com/ArcBlock/arc | 2026-12-10T15:49:12Z | wangshijun@wangshijun-mac-studio |
 | pr-14599-well-known-service-user-teams-arcblock-desktop-dark-full.png | https://github.com/ArcBlock/arc | 2026-12-10T15:50:01Z | wangshijun@wangshijun-mac-studio |
+| pr-14599-admin-teams-delete-dialog-zh-desktop-light.png | https://github.com/ArcBlock/arc | 2026-12-10T15:50:22Z | wangshijun@wangshijun-mac-studio |
