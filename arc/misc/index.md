@@ -424,3 +424,4 @@
 | pr-14602/06-arcspace-team-files-desktop-light.png | https://github.com/ArcBlock/arc | 2026-12-11T00:53:57Z | wangshijun@wangshijun-mac-studio |
 | pr-14602/07-non-opted-in-header-comparison.png | https://github.com/ArcBlock/arc | 2026-12-11T00:54:05Z | wangshijun@wangshijun-mac-studio |
 | pr-14605/arcspace-header-switcher-en.png | https://github.com/ArcBlock/arc | 2026-12-11T02:22:04Z | wangshijun@wangshijun-mac-studio |
+| pr-14605/arcspace-header-switcher-zh.png | https://github.com/ArcBlock/arc | 2026-12-11T02:22:19Z | wangshijun@wangshijun-mac-studio |
