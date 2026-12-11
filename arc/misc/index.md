@@ -427,3 +427,4 @@
 | pr-14605/arcspace-header-switcher-zh.png | https://github.com/ArcBlock/arc | 2026-12-11T02:22:19Z | wangshijun@wangshijun-mac-studio |
 | pr-14605/profile-teams-create-dialog-en.png | https://github.com/ArcBlock/arc | 2026-12-11T02:22:30Z | wangshijun@wangshijun-mac-studio |
 | pr-14605/profile-teams-desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-11T02:22:43Z | wangshijun@wangshijun-mac-studio |
+| pr-14605/profile-teams-desktop-light-en.png | https://github.com/ArcBlock/arc | 2026-12-11T02:22:55Z | wangshijun@wangshijun-mac-studio |
