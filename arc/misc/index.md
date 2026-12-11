@@ -429,3 +429,4 @@
 | pr-14605/profile-teams-desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-11T02:22:43Z | wangshijun@wangshijun-mac-studio |
 | pr-14605/profile-teams-desktop-light-en.png | https://github.com/ArcBlock/arc | 2026-12-11T02:22:55Z | wangshijun@wangshijun-mac-studio |
 | pr-14605/profile-teams-desktop-light-zh.png | https://github.com/ArcBlock/arc | 2026-12-11T02:23:06Z | wangshijun@wangshijun-mac-studio |
+| pr-14605/profile-teams-mobile-light-en.png | https://github.com/ArcBlock/arc | 2026-12-11T02:23:19Z | wangshijun@wangshijun-mac-studio |
