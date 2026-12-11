@@ -420,3 +420,4 @@
 | pr-14602/02-arcspace-switcher-desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-11T00:53:24Z | wangshijun@wangshijun-mac-studio |
 | pr-14602/03-arcspace-switcher-desktop-light-zh.png | https://github.com/ArcBlock/arc | 2026-12-11T00:53:32Z | wangshijun@wangshijun-mac-studio |
 | pr-14602/04-arcspace-switcher-mobile-390-en.png | https://github.com/ArcBlock/arc | 2026-12-11T00:53:41Z | wangshijun@wangshijun-mac-studio |
+| pr-14602/05-arcspace-team-space-desktop-light.png | https://github.com/ArcBlock/arc | 2026-12-11T00:53:49Z | wangshijun@wangshijun-mac-studio |
