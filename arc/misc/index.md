@@ -433,3 +433,4 @@
 | pr-14690/personal-audit-desktop-light-en.png | https://github.com/ArcBlock/arc | 2026-12-11T05:32:27Z | wangshijun@wangshijun-mac-studio |
 | pr-14690/personal-profile-switcher-open-en.png | https://github.com/ArcBlock/arc | 2026-12-11T05:32:44Z | wangshijun@wangshijun-mac-studio |
 | pr-14690/team-audit-desktop-light-en.png | https://github.com/ArcBlock/arc | 2026-12-11T05:32:55Z | wangshijun@wangshijun-mac-studio |
+| pr-14690/team-keys-desktop-light-zh.png | https://github.com/ArcBlock/arc | 2026-12-11T05:33:07Z | wangshijun@wangshijun-mac-studio |
