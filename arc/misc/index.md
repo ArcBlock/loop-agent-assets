@@ -436,3 +436,4 @@
 | pr-14690/team-keys-desktop-light-zh.png | https://github.com/ArcBlock/arc | 2026-12-11T05:33:07Z | wangshijun@wangshijun-mac-studio |
 | pr-14690/team-members-desktop-light-en.png | https://github.com/ArcBlock/arc | 2026-12-11T05:33:20Z | wangshijun@wangshijun-mac-studio |
 | pr-14690/team-profile-desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-11T05:33:31Z | wangshijun@wangshijun-mac-studio |
+| pr-14690/team-profile-desktop-light-en.png | https://github.com/ArcBlock/arc | 2026-12-11T05:33:42Z | wangshijun@wangshijun-mac-studio |
