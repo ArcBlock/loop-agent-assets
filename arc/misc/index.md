@@ -438,3 +438,4 @@
 | pr-14690/team-profile-desktop-dark-en.png | https://github.com/ArcBlock/arc | 2026-12-11T05:33:31Z | wangshijun@wangshijun-mac-studio |
 | pr-14690/team-profile-desktop-light-en.png | https://github.com/ArcBlock/arc | 2026-12-11T05:33:42Z | wangshijun@wangshijun-mac-studio |
 | pr-14690/team-profile-mobile-light-en.png | https://github.com/ArcBlock/arc | 2026-12-11T05:33:53Z | wangshijun@wangshijun-mac-studio |
+| issue15210-admin-teams-creation-dialog-en.png | https://github.com/ArcBlock/arc | 2026-12-13T03:09:34Z | wangshijun@wangshijun-mac-studio |
