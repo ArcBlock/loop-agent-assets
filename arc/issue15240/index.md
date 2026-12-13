@@ -1,0 +1,5 @@
+# arc/issue15240
+
+| file | source | uploaded | by |
+|---|---|---|---|
+| 20261213-092557-01-desktop-light-team-zh-open.png | https://github.com/ArcBlock/arc | 2026-12-13T09:25:57Z | wangshijun@wangshijun-mac-studio |
