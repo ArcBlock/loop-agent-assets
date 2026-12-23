@@ -442,3 +442,4 @@
 | issue15210-admin-teams-creation-dialog-zh.png | https://github.com/ArcBlock/arc | 2026-12-13T03:09:47Z | wangshijun@wangshijun-mac-studio |
 | arcsphere-no-mic-prompt-after.png | https://github.com/ArcBlock/arc | 2026-12-20T21:54:03Z | robmao@robmaos-Mac-Studio |
 | arcsphere-aside-no-adapter.png | https://github.com/ArcBlock/arc | 2026-12-23T03:41:32Z | robmao@robmaos-Mac-Studio |
+| arc-16579-chart-before.png | https://github.com/ArcBlock/arc | 2026-12-23T04:07:04Z | robmao@robmaos-Mac-Studio |
