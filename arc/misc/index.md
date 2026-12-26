@@ -445,3 +445,4 @@
 | arc-16579-chart-before.png | https://github.com/ArcBlock/arc | 2026-12-23T04:07:04Z | robmao@robmaos-Mac-Studio |
 | arc-16579-chart-after.png | https://github.com/ArcBlock/arc | 2026-12-23T04:07:12Z | robmao@robmaos-Mac-Studio |
 | arc-16579-android-before.png | https://github.com/ArcBlock/arc | 2026-12-26T05:30:27Z | robmao@robmaos-Mac-Studio |
+| arc-16579-android-after.png | https://github.com/ArcBlock/arc | 2026-12-26T05:30:36Z | robmao@robmaos-Mac-Studio |
